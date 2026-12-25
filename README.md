@@ -6,6 +6,8 @@ Grace es un programa para Windows que opera opciones binarias de un minuto con l
 
 **Hecha por un venezolano** 🇻🇪
 
+▶️ **Canal de YouTube:** [Algoritmo Cuántico](https://www.youtube.com/@AlgoritmoCu%C3%A1ntico)
+
 <!-- VIDEO: aquí va la miniatura con el enlace de YouTube -->
 
 ## Descargar
