@@ -1,0 +1,9 @@
+__pycache__/
+web_data/
+history_data/
+bot.log
+chat_history.json
+cuenta.json
+modelo.json
+operar.json
+*.log
